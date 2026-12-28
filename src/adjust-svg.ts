@@ -21,6 +21,9 @@ const cleanupStart = (svg: string): string => {
 
 const prepareSvgProps = (svg: string): string => {
   return svg
+    .replace(/<svg\b[^>]*>/, (tag) =>
+      tag.replace(/\sstyle\s*=\s*"[^"]*"/, ""),
+    )
     .replace(/<svg\s?([^>]*)?\swidth="[^"]*"/g, "<svg $1")
     .replace(/<svg\s?([^>]*)?\sheight="[^"]*"/g, "<svg $1")
     .replace(/<svg\s?([^>]*)?\sfill="[^"]*"/g, "<svg $1");

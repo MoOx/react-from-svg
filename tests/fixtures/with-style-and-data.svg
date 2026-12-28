@@ -1,4 +1,4 @@
-<svg>
+<svg style="color: red">
     <mask style="mask-type: alpha" />
     <circle cx="90" cy="90" data-circle="true" fill="black" />
 </svg>
